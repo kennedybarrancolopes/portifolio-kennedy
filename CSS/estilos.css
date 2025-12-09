@@ -1,0 +1,74 @@
+body {
+  font-family: Arial; /* Define a fonte de tudo que está no corpo */
+  margin: 0; /* Remove as margens padrão*/
+  background-color: white; /* Cor de fundo branca */
+  color: black; /* Cor do texto */
+}
+
+/* Formatação do menu */
+header {
+  background-color: #a12832; /* Cor de fundo do menu */
+  padding: 15px; /* Espaçamento interno */
+}
+
+/* Formataçõa dos links do menu */
+nav a { 
+  color: white; /* Cor do texto dos links */
+  margin-right: 15px; /* Espaço entre os links */
+  text-decoration: none; /* Remove o sublinhado */
+}
+
+nav button {
+  padding: 5px;
+}
+
+/* Formatação do conteúdo principal */
+section {
+  padding: 20px;
+  min-height: 80vh; /* Altura mínima da tela */
+
+  text-align: center;  /* Centraliza textos e títulos */
+}
+
+/* Formatação do rodapé */
+footer {
+  background-color: #522626; /* Cor de fundo */
+  color: white; /* Cor do texto */
+  text-align: center; /* Centraliza o conteúdo */
+  padding: 10px;
+}
+
+/* Formatação da área de navegação */
+nav {
+  display: flex; /* Organiza os itens em linha */
+  align-items: center; /* Alinha verticalmente */
+  justify-content: center; /* Centraliza os menus */
+  position: relative; /* Permite mover o botão */
+}
+
+/* Formatação do tema escuro */
+.dark {
+  background-color: #121212; /* Fundo escuro */
+  color: white; /* Texto branco */
+}
+
+#btnTema {
+  position: absolute; /* Permite posicionar livremente */
+  right: 15px; /* Posiciona o botão na extrema direita */
+}
+
+/* Formatação do formulário */
+form { 
+  max-width: 400px; /* Largura máxima */
+  margin: auto; /* Centraliza o formulário */
+}
+
+input, textarea {
+  width: 100%; /* Ocupa toda a largura */
+  text-align: center; /* Centraliza o texto */
+}
+
+form button {
+  display: block; /* Exibe como bloco */
+  margin: auto; /* Centraliza o botão */
+}
